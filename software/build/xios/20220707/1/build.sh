@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #- xios 20220707
-#  updated : 2026-08018
+#  updated : 2026-11-30
 
 # directory containing this script:
 BASE_DIR=$(readlink -f $(dirname ${0}))

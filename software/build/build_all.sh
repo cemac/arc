@@ -68,6 +68,8 @@ cd ${CEMAC_SOFTWARE}/build/xios/20220707/1 && build
 cd ${CEMAC_SOFTWARE}/build/jasper/4.2.9/1 && build
 # eccodes 2.35.0:
 cd ${CEMAC_SOFTWARE}/build/eccodes/2.35.0/1 && build
+# eccodes 2.50.1:
+cd ${CEMAC_SOFTWARE}/build/eccodes/2.50.1/1 && build
 
 # apptainer 1.5.4:
 cd ${CEMAC_SOFTWARE}/build/apptainer/1.5.4/1 && build

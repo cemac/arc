@@ -89,6 +89,8 @@ cd ${CEMAC_SOFTWARE}/build/panoply/5.10.3/1 && build
 cd ${CEMAC_SOFTWARE}/build/fcm/2021.05.0/1 && build
 # xconv 1.94:
 cd ${CEMAC_SOFTWARE}/build/xconv/1.94/1 && build
+# matlab 2026a:
+cd ${CEMAC_SOFTWARE}/build/matlab/2026a/1 && build
 
 # bisicles/gia 20210202:
 cd ${CEMAC_SOFTWARE}/build/bisicles/gia/20210202/1 && build

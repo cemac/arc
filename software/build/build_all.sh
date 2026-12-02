@@ -95,6 +95,8 @@ cd ${CEMAC_SOFTWARE}/build/matlab/2026a/1 && build
 cd ${CEMAC_SOFTWARE}/build/visit/3.5.0/1 && build
 # rose 2019.01.8:
 cd ${CEMAC_SOFTWARE}/build/rose/2019.01.8/1 && build
+# flex_extract 20250318:
+cd ${CEMAC_SOFTWARE}/build/flex_extract/20250318/1 && build
 
 # bisicles/gia 20210202:
 cd ${CEMAC_SOFTWARE}/build/bisicles/gia/20210202/1 && build

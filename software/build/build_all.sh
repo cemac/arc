@@ -91,6 +91,8 @@ cd ${CEMAC_SOFTWARE}/build/fcm/2021.05.0/1 && build
 cd ${CEMAC_SOFTWARE}/build/xconv/1.94/1 && build
 # matlab 2026a:
 cd ${CEMAC_SOFTWARE}/build/matlab/2026a/1 && build
+# visit 3.5.0:
+cd ${CEMAC_SOFTWARE}/build/visit/3.5.0/1 && build
 
 # bisicles/gia 20210202:
 cd ${CEMAC_SOFTWARE}/build/bisicles/gia/20210202/1 && build

@@ -170,7 +170,7 @@ if [ ! -e ${INSTALL_DIR}/bin/flex_extract_submit ] ; then
   # build calc_etadot:
   cd ${APP_NAME}-${APP_VERSION}/Source/Fortran
   \cp makefile_local_gfortran makefile_local_gfortran.original
-  sed -i 's|^\(ECCODES_LIB = \).*$|\1 -Wl,-rpath=${ECCODES_HOME}/lib -leccodes_f90 -leccodes|g' \
+  sed -i 's|^\(ECCODES_LIB = \).*$|\1 -Wl,-rpath=${GNU_HOME}/lib64 -Wl,-rpath=${ECCODES_HOME}/lib -leccodes_f90 -leccodes|g' \
     makefile_local_gfortran
   sed -i 's|^\(ECCODES_INCLUDE_DIR=\).*$|\1${ECCODES_HOME}/include|g' \
     makefile_local_gfortran

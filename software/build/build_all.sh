@@ -106,6 +106,10 @@ cd ${CEMAC_SOFTWARE}/build/bisicles/gia/20210202/1 && build
 cd ${CEMAC_SOFTWARE}/build/bisicles/20261120/1 && build
 # famous 2026010700:
 cd ${CEMAC_SOFTWARE}/build/famous/2026010700/1 && build
+# flexpart 10.4:
+cd ${CEMAC_SOFTWARE}/build/flexpart/10.4/1 && build
+# flexpart 11.1:
+cd ${CEMAC_SOFTWARE}/build/flexpart/11.1/1 && build
 
 # update permissions ... :
 echo "*  updating permissions in ${CEMAC_DIR}"

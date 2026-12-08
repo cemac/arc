@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #- atlas 3.10.3
-#  updated : 2026-11-17
+#  updated : 2026-12-08
 
 # directory containing this script:
 BASE_DIR=$(readlink -f $(dirname ${0}))
@@ -104,6 +104,8 @@ do
         src/lapack/reference/make.inc.example.original
     sed -i "s|^CC = .*$|CC = ${CC}|g" src/lapack/reference/make.inc.example
     sed -i "s|^FC = .*$|FC = ${FC}|g" src/lapack/reference/make.inc.example
+    sed -i "s|^\(CFLAGS = \)\(.*$\)|\1-fPIC \2|g" src/lapack/reference/make.inc.example
+    sed -i "s|^\(FFLAGS = \)\(.*$\)|\1-fPIC \2|g" src/lapack/reference/make.inc.example
     if [ "${CMP}" = "nvhpc" ] ; then
       sed -i "s| -frecursive||g" src/lapack/reference/make.inc.example
     fi

@@ -62,6 +62,7 @@ cd ${CEMAC_SOFTWARE}/build/netcdf/3.6.3/1 && build
 cd ${CEMAC_SOFTWARE}/build/fftw/3.3.11/1 && build
 # atlas 3.10.3:
 cd ${CEMAC_SOFTWARE}/build/atlas/3.10.3/1 && build
+
 # xios 20220707:
 cd ${CEMAC_SOFTWARE}/build/xios/20220707/1 && build
 # jasper 4.2.9:
@@ -110,6 +111,8 @@ cd ${CEMAC_SOFTWARE}/build/famous/2026010700/1 && build
 cd ${CEMAC_SOFTWARE}/build/flexpart/10.4/1 && build
 # flexpart 11.1:
 cd ${CEMAC_SOFTWARE}/build/flexpart/11.1/1 && build
+# fluidity 4.1.20:
+cd ${CEMAC_SOFTWARE}/build/fluidity/4.1.20/1 && build
 
 # update permissions ... :
 echo "*  updating permissions in ${CEMAC_DIR}"

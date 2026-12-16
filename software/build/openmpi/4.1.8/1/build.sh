@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #- openmpi 4.1.8
-#  updated : 2026-10-02
+#  updated : 2026-12-16
 
 # directory containing this script:
 BASE_DIR=$(readlink -f $(dirname ${0}))
@@ -12,6 +12,7 @@ APPS_DIR="${CEMAC_SOFTWARE}/libraries"
 # app information:
 APP_NAME='openmpi'
 APP_VERSION='4.1.8'
+LIBFABRIC_DIR='/opt/ohpc/pub/mpi/libfabric/1.18.0'
 # build version:
 BUILD_VERSION='1'
 # top level build dir:
@@ -122,6 +123,13 @@ do
     # extract source:
     tar xzf ${SRC_DIR}/${APP_NAME}-${APP_VERSION}.tar.gz
     cd ${APP_NAME}-${APP_VERSION}
+    # compiler specific config options:
+    if [ "${CMP}" = "nvhpc" ] ; then
+      MY_CUDA_DIR="$(readlink -f ${NVHPC_HOME}/cuda/bin/..)"
+      MY_CONFIG_FLAGS="--with-cuda=${MY_CUDA_DIR}"
+    else
+      MY_CONFIG_FLAGS='--with-cuda=no'
+    fi
     # configure and build:
     ./configure \
       --enable-shared \
@@ -134,19 +142,11 @@ do
       --with-libevent=internal \
       --with-pmix=internal \
       --disable-show-load-errors-by-default \
-      --with-cuda=no \
+      --with-ofi=${LIBFABRIC_DIR} \
+      ${MY_CONFIG_FLAGS} \
       --prefix=${INSTALL_DIR} && \
     make -j16 && \
     make -j16 install
-  fi
-  # wrap srun ... :
-  if [ ! -e ${INSTALL_DIR}/bin/srun ] ; then
-    cat > ${INSTALL_DIR}/bin/srun <<EOF
-#!/bin/bash
-export OMPI_MCA_orte_precondition_transports="\$(uuidgen | awk -F '-' '{print \$1\$2\$3"-"\$4\$5}')"
-exec /usr/bin/srun "\${@}"
-EOF
-    chmod 755 ${INSTALL_DIR}/bin/srun
   fi
   # module file for this application:
   MODULEFILE=${MODULEFILES_DIR}/${FLAVOUR}/${APP_NAME}/${APP_VERSION}.lua

@@ -75,10 +75,10 @@ if [ ! -e ${INSTALL_DIR}/compilers/bin/nvfortran ] ; then
   ./install
   # remove REDIST files:
   \rm -fr ${INSTALL_DIR}/INSTALL/Linux_x86_64/${APP_VERSION}/REDIST
-  # replace cuda files with required version:
+  # add alternative cuda version files:
   for i in comm_libs cuda math_libs profilers
   do
-    rsync -aS --delete ${INSTALL_DIR}/INSTALL/Linux_x86_64/${CUDA_NVHPC_VERSION}/${i}/ \
+    rsync -aS ${INSTALL_DIR}/INSTALL/Linux_x86_64/${CUDA_NVHPC_VERSION}/${i}/${CUDA_VERSION} \
       ${INSTALL_DIR}/INSTALL/Linux_x86_64/${APP_VERSION}/${i}/
   done
   # create symlink for compat dir:

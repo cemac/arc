@@ -62,7 +62,8 @@ cd ${CEMAC_SOFTWARE}/build/netcdf/3.6.3/1 && build
 cd ${CEMAC_SOFTWARE}/build/fftw/3.3.11/1 && build
 # atlas 3.10.3:
 cd ${CEMAC_SOFTWARE}/build/atlas/3.10.3/1 && build
-
+# cudecomp 0.7.0:
+cd ${CEMAC_SOFTWARE}/build/cudecomp/0.7.0/1 && build
 # xios 20220707:
 cd ${CEMAC_SOFTWARE}/build/xios/20220707/1 && build
 # jasper 4.2.9:

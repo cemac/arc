@@ -114,6 +114,8 @@ cd ${CEMAC_SOFTWARE}/build/flexpart/10.4/1 && build
 cd ${CEMAC_SOFTWARE}/build/flexpart/11.1/1 && build
 # fluidity 4.1.20:
 cd ${CEMAC_SOFTWARE}/build/fluidity/4.1.20/1 && build
+# cmaq 20250825:
+cd ${CEMAC_SOFTWARE}/build/cmaq/20250825/1 && build
 
 # update permissions ... :
 echo "*  updating permissions in ${CEMAC_DIR}"

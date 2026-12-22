@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #- cudecomp 0.7.0
-#  updated : 2026-10-07
+#  updated : 2026-12-16
 
 # directory containing this script:
 BASE_DIR=$(readlink -f $(dirname ${0}))
